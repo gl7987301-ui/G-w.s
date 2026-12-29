@@ -1,0 +1,207 @@
+.add {
+  background-color: #E6E6E6;
+  border: none;
+ 
+  margin-left: 200px;
+  margin-right: 80px;
+}
+
+.tl {
+  display: flex;
+  margin-right: -300px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+  margin-left: -35px;
+}
+
+.ft {
+  display: flex;
+  margin-left: 40px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+}
+
+.bsat {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  background-color: #E6E6E6;
+  border: solid #E6E6E6;
+  border-radius: 10px;
+  padding-top: 2.5px;
+  padding-bottom: 2.5px;
+  margin-top: -4px;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+}
+
+img {
+  height: 136px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.h2 {
+  text-align: right;
+  direction: rtl;
+  font-weight: bold;
+  text-shadow: 0 0.6px 0 black;
+  margin-right: 5px;
+}
+
+.b1 {
+  background-color: #eee;
+  border: solid #eee;
+  border-radius: 20px;
+  height: 40px;
+  width: 70px;
+  color: black;
+  float: right;
+  margin-right: 10px;
+  margin-left: 100%;
+  margin-top: -15px;
+  margin-bottom: 10px;
+}
+
+hr {
+  color: #eee;
+}
+
+.h22 {
+  text-align: right;
+  text-shadow: 0 0.6px 0 black;
+  margin-right: 5px;
+}
+
+.h32 {
+  color: red;
+  text-shadow: 0 0.6px 0 red;
+  margin-top: 25px;
+}
+
+.d1 {
+  display: flex;
+  direction: rtl;
+}
+
+.img {
+  height: 110px;
+  width: 110px;
+  border: solid black;
+  border-radius: 50%;
+  float: right;
+  margin-right: 10px;
+}
+
+.p {
+  float: right;
+  margin-right: 10px;
+}
+
+.p2 {
+  color: #65676B;
+  float: right;
+  margin-right: -50px;
+  margin-top: 5px;
+}
+
+.b2 {
+  width: 120px;
+  height: 40px;
+  margin-left: 10px;
+  border: solid #eee;
+  background-color: #eee;
+  border-radius: 10px;
+}
+
+.d3 {
+  display: flex;
+}
+
+.b3 {
+  width: 120px;
+  height: 40px;
+  margin-left: 10px;
+  border: solid #2C3EFF;
+  background-color: #2C3EFF;
+  border-radius: 10px;
+  color: white;
+}
+
+button {
+  touch-action: manipulation;
+  will-change: transform;
+  transition: transform 80ms ease, background-color 80ms ease;
+}
+
+button:active {
+  transform: scale(0.10);
+}
+
+.tl {
+  display: flex;
+  margin-right: -320px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+  margin-left: -32.5px;
+}
+
+
+.ft {
+  display: flex;
+  margin-left: 50px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+}
+
+.add {
+  background-color: #E6E6E6;
+  border: none;
+ 
+  margin-left: 150px;
+  margin-right: 80px;
+}
+
+.prof {
+  background-color: #E6E6E6;
+  border: none;
+  position: absolute;
+  margin-left: -195px;
+}
+
+.bsat {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  background-color: #E6E6E6;
+  border: solid #E6E6E6;
+  border-radius: 10px;
+  padding-top: 2.5px;
+  padding-bottom: 2.5px;
+  width: 90%;
+  margin-left: 5%;
+}
+
+.note {
+  
+  border: none;
+  position: absolute;
+  margin-left: -265px;
+  background: none;
+  
+}

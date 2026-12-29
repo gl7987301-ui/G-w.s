@@ -1,0 +1,209 @@
+
+.add {
+  background-color: #E6E6E6;
+  border: none;
+ 
+  margin-left: 200px;
+  margin-right: 80px;
+}
+
+.rf {
+  background-color: white;
+  margin-left: 150px;
+  border: none;
+}
+
+.tl {
+  display: flex;
+  margin-right: -300px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+  margin-left: -35px;
+}
+
+
+.ft {
+  display: flex;
+  margin-left: 40px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+}
+
+.bsat {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  background-color: #E6E6E6;
+  border: solid #E6E6E6;
+  border-radius: 10px;
+  padding-top: 2.5px;
+  padding-bottom: 2.5px;
+}
+.pro {
+  background-color: #E6E6E6;
+  border: none;
+  position: absolute;
+  margin-left: -195px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  margin-top: 136px;
+}
+
+.img {
+  width: 100%;
+  height: 200px;
+}
+
+.img1 {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  margin-top: -120px;
+  margin-left: 90px;
+  border: solid white 2px;
+}
+
+.name {
+  text-align: center;
+  margin-top: -5px;
+  margin-right: 10px;
+}
+
+.friends {
+  text-align: center;
+  direction: rtl;
+}
+
+.zero {
+  text-align: center;
+  margin-top: -43px;
+  margin-right: 60px;
+}
+
+.d1 {
+  margin-top: -20px;
+}
+
+.information {
+  text-align: right;
+  margin-right: 10px;
+}
+
+.home {
+  text-align: right;
+  margin-right: 10px;
+}
+
+.from {
+  text-align: right;
+  margin-top: -45px;
+  margin-right: 40px;
+}
+
+.birthday {
+  text-align: right;
+  margin-right: 10px;
+}
+
+.moaled {
+  text-align: right;
+  margin-top: -45px;
+  margin-right: 40px;
+}
+
+.school {
+  text-align: right;
+  margin-right: 10px;
+}
+
+.s_name {
+  text-align: right;
+  margin-top: -45px;
+  margin-right: 40px;
+}
+
+.photos {
+  text-align: right;
+  margin-right: 10px;
+  direction: rtl;
+}
+
+.no {
+  text-align: center;
+}
+
+button {
+  touch-action: manipulation;
+  will-change: transform;
+  transition: transform 80ms ease, background-color 80ms ease;
+}
+
+button:active {
+  transform: scale(0.10);
+}
+
+.tl {
+  display: flex;
+  margin-right: -320px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+  margin-left: -32.5px;
+}
+
+
+.ft {
+  display: flex;
+  margin-left: 50px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+}
+
+.add {
+  background-color: #E6E6E6;
+  border: none;
+ 
+  margin-left: 150px;
+  margin-right: 80px;
+}
+
+.pro {
+  background-color: #E6E6E6;
+  border: none;
+  position: absolute;
+  margin-left: -195px;
+}
+
+.bsat {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  background-color: #E6E6E6;
+  border: solid #E6E6E6;
+  border-radius: 10px;
+  padding-top: 2.5px;
+  padding-bottom: 2.5px;
+  width: 90%;
+  margin-left: 5%;
+}
+
+.note {
+  
+  border: none;
+  position: absolute;
+  margin-left: -265px;
+  background: none;
+  
+}

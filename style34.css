@@ -1,0 +1,422 @@
+.b1 {
+  margin-left: 320px;
+  background-color: black;
+  border: solid black;
+  color: white;
+  border-radius: 50px;
+  width: 50px;
+  height: 50px;
+  padding-bottom: 50px;
+  padding-top: -20px;
+}
+
+.h2 {
+  color: blue;
+  text-align: center;
+  color: blue;
+  padding-top: 100px;
+}
+
+.sy {
+  margin-left: 300px;
+  color: #000; 
+}
+
+.rf {
+  margin-left: 150px;
+  border: none;
+}
+
+.h22 {
+  text-align: right;
+  color: black;
+  margin-right: 10px;
+  margin-top: -5px;
+padding-bottom: 30px;
+}
+
+.bsat {
+  display: flex;
+}
+
+.p0 {
+   padding-left: 210px;
+   padding-right: 0px;
+   white-space: nowrap;
+   background-size: 40px 40px;
+   background-position: 340px;
+   color: black;
+   margin-left: 65px;
+   margin-top: 20px;
+   
+}
+
+.da {
+  padding-left: 270px;
+  color: #65676B;
+  margin-top: -10px;
+}
+
+.d1 {
+    width: 100%;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+  width: 130%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  display: block;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  color: white;
+  zoom: 100%;
+}
+
+.bf {
+
+   color: black;
+  width: 100%;
+  text-align: right;
+  margin-right: 20px;
+  margin-left: -10px;
+}
+
+.buut {
+    padding: 0;
+    margin: 0;
+    display: inline; /* بدلاً من block أو flex العادية ليتطابق مع حجم المحتوى تماماً */
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    line-height: 0;       /* يمنع أي فراغات نصية رأسية */
+    background-color: white;
+}
+
+
+form {
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+
+.ss {
+  color: #000;
+  text-align: center;
+}
+
+video {
+  width: 391px;
+  height: 500px;
+  margin: 0;
+  padding: 0;
+  display: block;
+  object-fit: cover;
+}
+
+.ii1 {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  margin-bottom: -54px;
+  margin-left: 340px;
+}
+
+.im {
+  margin-left: 80px;
+  margin-right: 30px;
+  display: flex;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  text-align: center;
+  padding-top: 0px;
+  padding-left: 7px;
+  border: solid black;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.im2 {
+  margin-left: 30px;
+  display: flex;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  text-align: center;
+  padding-top: 0px;
+  padding-left: 7px;
+  border: solid black;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.bs {
+  display: flex;
+}
+
+.im3 {
+  margin-left: 60px;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  text-align: center;
+  padding-top: 3px;
+  padding-left: 6px;
+  border: solid black;
+}
+
+body {
+  zoom: 100%;
+}
+
+.p00 {
+   padding-left: 0px;
+   padding-right: 0px;
+   white-space: nowrap;
+   background-size: 40px 40px;
+   background-position: 340px;
+   color: black;
+   margin-left: 290px;
+   margin-right: 0px;
+   margin-top: 22px;
+   direction: rtl;
+   color: black;
+}
+
+.check {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  margin-bottom: -60px;
+  margin-left: 335px;
+}
+
+.shar {
+  margin-top: 21px;
+  margin-left: -75px;
+}
+
+.pro {
+  display: flex;
+}
+
+.h40 {
+  height: 40px;
+  width: 40px;
+}
+
+.b1 {
+  margin-left: 320px;
+  background-color: black;
+  border: solid black;
+  color: white;
+  border-radius: 50px;
+  width: 50px;
+  height: 50px;
+  padding-bottom: 50px;
+  padding-top: -20px;
+}
+
+.h2 {
+  
+  
+}
+
+.add {
+  background-color: #E6E6E6;
+  border: none;
+ 
+  margin-left: 200px;
+  margin-right: 80px;
+}
+
+
+.tl {
+  display: flex;
+  margin-right: -300px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+  margin-left: -35px;
+}
+
+
+.ft {
+  display: flex;
+  margin-left: 40px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+}
+
+.bsat {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  background-color: #E6E6E6;
+  border: solid #E6E6E6;
+  border-radius: 10px;
+  padding-top: 2.5px;
+  padding-bottom: 2.5px;
+}
+
+.rf {
+  background-color: white;
+  margin-left: 150px;
+  border: none;
+}
+
+.check {
+  margin-bottom: -70px;
+  margin-left: 260px;
+  margin-top: 23px;
+  height: 0;
+}
+
+.h40 {
+  text-align: center;
+  margin-bottom: -180px;
+  display: block;
+  position: static;
+  margin-left: 15px;
+  height: 40px;
+  width: 40px;
+}
+
+body {
+  margin-top: 10px;
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.bsat {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  background-color: #E6E6E6;
+  border: solid #E6E6E6;
+  border-radius: 10px;
+  padding-top: 2.5px;
+  padding-bottom: 2.5px;
+}
+
+* {
+  overflow-x: hidden;
+}
+
+button {
+  touch-action: manipulation;
+  will-change: transform;
+  transition: transform 80ms ease, background-color 80ms ease;
+}
+
+button:active {
+  transform: scale(0.10);
+}
+
+button {
+  touch-action: manipulation;
+  will-change: transform;
+  transition: transform 80ms ease, background-color 80ms ease;
+}
+
+button:active {
+  transform: scale(0.10);
+}
+
+.tl {
+  display: flex;
+  margin-right: -320px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+  margin-left: -32.5px;
+}
+
+
+.ft {
+  display: flex;
+  margin-left: 50px;
+  border: none;
+  background-color: #E6E6E6;
+  font-size: 20px;
+  position: absolute;
+}
+
+.add {
+  background-color: #E6E6E6;
+  border: none;
+ 
+  margin-left: 150px;
+  margin-right: 80px;
+}
+
+.prof {
+  background-color: #E6E6E6;
+  border: none;
+  position: absolute;
+  margin-left: -195px;
+}
+
+.bsat {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  background-color: #E6E6E6;
+  border: solid #E6E6E6;
+  border-radius: 10px;
+  padding-top: 2.5px;
+  padding-bottom: 2.5px;
+  width: 90%;
+  margin-left: 5%;
+}
+
+.note {
+  
+  border: none;
+  position: absolute;
+  margin-left: -265px;
+  background: none;
+  
+}
+
+.com {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-left: 335px;
+  margin-bottom: 40px;
+  margin-top: 10px;
+}
+
+.veri {
+  position: absolute;
+  margin-left: 265px;
+  margin-top: 22px;
+}
+
+.pro {
+  margin-top: -60px;
+}

@@ -1,0 +1,168 @@
+.ma {
+  margin-left: 250px;
+  background-color: black;
+  border: solid black;
+  color: white;
+  border-radius: 50px;
+  width: 50px;
+  height: 50px;
+  /* استبدل هذا باسم الكلاس الخاص بالزر أو العنصر الحاضن */
+  display: flex;
+  align-items: center;    /* لتوسيط العنصر عمودياً (في المنتصف تماماً) */
+  justify-content: center; /* لتوسيط العنصر أفقياً */
+
+}
+
+.G {
+  border: none;
+  background-color: #eee;
+  margin-top: 7px;
+  margin-left: 0px;
+}
+
+.fx {
+  display: flex;
+  white-space: nowrap;
+}
+
+.re {
+  border: none;
+  background-color: #eee;
+  margin-top: 7px;
+  margin-left: 10px;
+}
+
+.hre {
+  background-color: black;
+  border: solid black;
+  color: white;
+  border-radius: 50px;
+  width: 50px;
+  height: 50px;
+  /* استبدل هذا باسم الكلاس الخاص بالزر أو العنصر الحاضن */
+  display: flex;
+  align-items: center;    /* لتوسيط العنصر عمودياً (في المنتصف تماماً) */
+  justify-content: center; /* لتوسيط العنصر أفقياً */
+
+}
+
+.d1 {
+  background-color: #eee;
+  width: 400px;
+  border-radius: 20px;
+  height: 100px;
+  margin-top: 5px;
+  margin-left: 12px;
+  box-shadow: 3px 3px 1px 3px rgba(238, 238, 238, 1);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  zoom: 92%;
+  margin-top: 10px;
+  font-family: "Lateef" , serif;
+  font-size: 20px;
+}
+
+.d2 {
+  border: solid black;
+  border-radius: 50%;
+  height: 400px;
+  width: 400px;
+  margin-left: 0;
+  background-color: #EEEEEE;
+  background-image: url('IMG_٢٠٢٦١٢١٤_٢٢٤٦٥٦.jpg');
+background-size: 100% 100%;
+background-repeat: no-repeat;
+  
+}
+
+.log {
+  text-align: center;
+  margin-top: -43px;
+}
+
+.email {
+  width: 250px;
+  height: 30px;
+  border: solid #161616;
+  border-radius: 10px;
+  margin-left: 70px;
+}
+
+.pw {
+  width: 250px;
+  height: 30px;
+  border: solid #161616;
+  border-radius: 10px;
+  margin-left: 70px;
+}
+
+.for_pw {
+  text-align: center;
+}
+
+a::hover {
+  color: red;
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.login {
+  text-align: center;
+  color: white;
+  margin-top: 7px;
+}
+
+.sub {
+  background-color: #2537FF;
+  border: solid #2537FF;
+  height: 40px;
+  width: 250px;
+  margin-left: 75px;
+  border-radius: 15px;
+}
+
+.web_name {
+  text-align: center;
+  color: red;
+}
+
+.ss {
+  margin-top: -70px;
+  text-align: center;
+  color: #161616;
+  padding-bottom: 20px;
+}
+
+b {
+  border-radius: 50%;
+  border: solid #161616;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  margin-top: 40px;
+}
+
+.email, .pw::placeholder {
+  text-align: right;
+}
+
+button {
+  touch-action: manipulation;
+  will-change: transform;
+  transition: transform 80ms ease, background-color 80ms ease;
+}
+
+button:active {
+  transform: scale(0.10);
+}
+
+body {
+  background-color: #D5D6D7;
+}
